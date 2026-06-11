@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv/
+venv/
+conda-meta/
+
+# Data / cache / large files
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.zip
+*.tar
+*.tar.gz
+data/
+cache/
+raw_imu_deep_cache_*.npz
+
+# Results / logs
+wandb/
+runs/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# macOS
+.DS_Store

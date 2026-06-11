@@ -1,0 +1,39 @@
+{
+  "accuracy": 0.9221556886227545,
+  "balanced_accuracy": 0.9286238262910798,
+  "confusion_matrix": {
+    "fn": 11,
+    "fp": 2,
+    "tn": 69,
+    "tp": 85
+  },
+  "normal_subjects": [
+    "BSNC027",
+    "BSNC028",
+    "BSNC029",
+    "BSNC030",
+    "BSNC031",
+    "BSNC032",
+    "BSNC033",
+    "BSNC034",
+    "BSNC035",
+    "BSNC036"
+  ],
+  "num_evaluated_trials": 167,
+  "num_features": 134,
+  "num_trials": 167,
+  "patient_subjects": [
+    "CIP001",
+    "CIP002",
+    "CIP003",
+    "CIP004",
+    "CIP005",
+    "CIP006",
+    "CIP007",
+    "CIP009",
+    "CIP010"
+  ],
+  "roc_auc": 0.98268779342723,
+  "sensitivity_patient_recall": 0.8854166666666666,
+  "specificity_normal_recall": 0.971830985915493
+}

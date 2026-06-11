@@ -1,0 +1,9 @@
+{
+  "num_archives": 151,
+  "num_not_fully_extracted": 8,
+  "status_counts": {
+    "extracted_direct": 142,
+    "extracted_stem_dir": 1,
+    "invalid_zip": 8
+  }
+}

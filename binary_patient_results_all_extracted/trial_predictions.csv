@@ -1,0 +1,339 @@
+subject_id,label,true_class,patient_probability,predicted_label,condition,condition_group,file_name,source_group,csv_path
+BSNC027,0,normal,0.20721575,0,Normal,normal_walk,20220531-092917_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC027_20220721-123534CDT/Walk_trials.csv
+BSNC027,0,normal,0.28565341,0,WWHT Horz,wwht,20220531-093108_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC027_20220721-123534CDT/Walk_trials.csv
+BSNC027,0,normal,0.10892334,0,Fast,fast_walk,20220531-093208_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC027_20220721-123534CDT/Walk_trials.csv
+BSNC027,0,normal,0.02738042,0,Open Ended,other_walk,20220531-093959_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC027_20220721-123534CDT/Walk_trials.csv
+BSNC027,0,normal,0.35506285,0,Normal,normal_walk,20220609-121913_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC027_20220721-123534CDT/Walk_trials.csv
+BSNC027,0,normal,0.42907848,0,WWHT Horz,wwht,20220609-122118_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC027_20220721-123534CDT/Walk_trials.csv
+BSNC027,0,normal,0.10163798,0,Fast,fast_walk,20220609-122238_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC027_20220721-123534CDT/Walk_trials.csv
+BSNC027,0,normal,0.03379890,0,Open Ended,other_walk,20220609-122748_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC027_20220721-123534CDT/Walk_trials.csv
+BSNC028,0,normal,0.09103871,0,Normal,normal_walk,20220531-140716_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC028_20220721-123613CDT/Walk_trials.csv
+BSNC028,0,normal,0.47204354,0,WWHT Horz,wwht,20220531-140926_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC028_20220721-123613CDT/Walk_trials.csv
+BSNC028,0,normal,0.05498461,0,Fast,fast_walk,20220531-141102_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC028_20220721-123613CDT/Walk_trials.csv
+BSNC028,0,normal,0.01535568,0,Open Ended,other_walk,20220531-141735_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC028_20220721-123613CDT/Walk_trials.csv
+BSNC028,0,normal,0.16532166,0,Normal,normal_walk,20220623-151302_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC028_20220721-123613CDT/Walk_trials.csv
+BSNC028,0,normal,0.18318904,0,WWHT Horz,wwht,20220623-151431_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC028_20220721-123613CDT/Walk_trials.csv
+BSNC028,0,normal,0.02380841,0,Fast,fast_walk,20220623-151610_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC028_20220721-123613CDT/Walk_trials.csv
+BSNC028,0,normal,0.00412908,0,Open Ended,other_walk,20220623-152124_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC028_20220721-123613CDT/Walk_trials.csv
+BSNC029,0,normal,0.33722721,0,Normal,normal_walk,20220602-120345_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC029_20220721-123636CDT/Walk_trials.csv
+BSNC029,0,normal,0.41726684,0,WWHT Horz,wwht,20220602-120602_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC029_20220721-123636CDT/Walk_trials.csv
+BSNC029,0,normal,0.11345162,0,Fast,fast_walk,20220602-120726_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC029_20220721-123636CDT/Walk_trials.csv
+BSNC029,0,normal,0.99917282,1,Open Ended,other_walk,20220602-121557_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC029_20220721-123636CDT/Walk_trials.csv
+BSNC029,0,normal,0.31348038,0,Normal,normal_walk,20220610-115406_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC029_20220721-123636CDT/Walk_trials.csv
+BSNC029,0,normal,0.33870479,0,WWHT Horz,wwht,20220610-115617_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC029_20220721-123636CDT/Walk_trials.csv
+BSNC029,0,normal,0.11660625,0,Fast,fast_walk,20220610-115728_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC029_20220721-123636CDT/Walk_trials.csv
+BSNC029,0,normal,0.03779850,0,Open Ended,other_walk,20220610-120322_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC029_20220721-123636CDT/Walk_trials.csv
+BSNC030,0,normal,0.22540220,0,Normal,normal_walk,20220606-101707_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC030_20220721-123657CDT/Walk_trials.csv
+BSNC030,0,normal,0.34708890,0,WWHT Horz,wwht,20220606-101858_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC030_20220721-123657CDT/Walk_trials.csv
+BSNC030,0,normal,0.20748662,0,Fast,fast_walk,20220606-102007_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC030_20220721-123657CDT/Walk_trials.csv
+BSNC030,0,normal,0.16836933,0,Open Ended,other_walk,20220606-102830_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC030_20220721-123657CDT/Walk_trials.csv
+BSNC030,0,normal,0.22605266,0,Normal,normal_walk,20220616-094458_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC030_20220721-123657CDT/Walk_trials.csv
+BSNC030,0,normal,0.29654505,0,WWHT Horz,wwht,20220616-094732_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC030_20220721-123657CDT/Walk_trials.csv
+BSNC030,0,normal,0.13280726,0,Fast,fast_walk,20220616-094852_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC030_20220721-123657CDT/Walk_trials.csv
+BSNC030,0,normal,0.09837862,0,Open Ended,other_walk,20220616-095400_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC030_20220721-123657CDT/Walk_trials.csv
+BSNC031,0,normal,0.11226933,0,Normal,normal_walk,20220607-101620_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC031_20220721-123719CDT/Walk_trials.csv
+BSNC031,0,normal,0.09827600,0,WWHT Horz,wwht,20220607-101853_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC031_20220721-123719CDT/Walk_trials.csv
+BSNC031,0,normal,0.06879389,0,Fast,fast_walk,20220607-102051_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC031_20220721-123719CDT/Walk_trials.csv
+BSNC031,0,normal,0.01025627,0,Open Ended,other_walk,20220607-102825_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC031_20220721-123719CDT/Walk_trials.csv
+BSNC031,0,normal,0.10786291,0,Normal,normal_walk,20220623-095731_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC031_20220721-123719CDT/Walk_trials.csv
+BSNC031,0,normal,0.24758120,0,WWHT Horz,wwht,20220623-095903_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC031_20220721-123719CDT/Walk_trials.csv
+BSNC031,0,normal,0.06686145,0,Fast,fast_walk,20220623-100033_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC031_20220721-123719CDT/Walk_trials.csv
+BSNC031,0,normal,0.01063244,0,Open Ended,other_walk,20220623-100629_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC031_20220721-123719CDT/Walk_trials.csv
+BSNC032,0,normal,0.39583621,0,Normal,normal_walk,20220607-140631_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC032_20220721-123736CDT/Walk_trials.csv
+BSNC032,0,normal,0.14718387,0,Fast,fast_walk,20220607-140833_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC032_20220721-123736CDT/Walk_trials.csv
+BSNC032,0,normal,0.13561712,0,Open Ended,other_walk,20220607-141343_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC032_20220721-123736CDT/Walk_trials.csv
+BSNC033,0,normal,0.11852030,0,Normal,normal_walk,20220609-100731_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC033_20220721-123756CDT/Walk_trials.csv
+BSNC033,0,normal,0.10602928,0,WWHT Horz,wwht,20220609-100916_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC033_20220721-123756CDT/Walk_trials.csv
+BSNC033,0,normal,0.03952269,0,Fast,fast_walk,20220609-101103_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC033_20220721-123756CDT/Walk_trials.csv
+BSNC033,0,normal,0.01632339,0,Open Ended,other_walk,20220609-101649_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC033_20220721-123756CDT/Walk_trials.csv
+BSNC033,0,normal,0.10892813,0,Normal,normal_walk,20220616-135349_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC033_20220721-123756CDT/Walk_trials.csv
+BSNC033,0,normal,0.21141671,0,WWHT Horz,wwht,20220616-135542_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC033_20220721-123756CDT/Walk_trials.csv
+BSNC033,0,normal,0.03501131,0,Fast,fast_walk,20220616-135700_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC033_20220721-123756CDT/Walk_trials.csv
+BSNC033,0,normal,0.01092300,0,Open Ended,other_walk,20220616-140147_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC033_20220721-123756CDT/Walk_trials.csv
+BSNC034,0,normal,0.16229044,0,Normal,normal_walk,20220609-161004_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC034_20220721-123812CDT/Walk_trials.csv
+BSNC034,0,normal,0.33738784,0,WWHT Horz,wwht,20220609-161157_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC034_20220721-123812CDT/Walk_trials.csv
+BSNC034,0,normal,0.07710854,0,Fast,fast_walk,20220609-161302_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC034_20220721-123812CDT/Walk_trials.csv
+BSNC034,0,normal,0.05401904,0,Open Ended,other_walk,20220609-161845_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC034_20220721-123812CDT/Walk_trials.csv
+BSNC034,0,normal,0.30950923,0,Normal,normal_walk,20220719-095704_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC034_20220721-123812CDT/Walk_trials.csv
+BSNC034,0,normal,0.53089770,1,WWHT Horz,wwht,20220719-095901_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC034_20220721-123812CDT/Walk_trials.csv
+BSNC034,0,normal,0.14635261,0,Fast,fast_walk,20220719-100022_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC034_20220721-123812CDT/Walk_trials.csv
+BSNC034,0,normal,0.03628243,0,Open Ended,other_walk,20220719-100718_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC034_20220721-123812CDT/Walk_trials.csv
+BSNC035,0,normal,0.46373633,0,Normal,normal_walk,20220613-091319_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC035_20220721-123828CDT/Walk_trials.csv
+BSNC035,0,normal,0.39522445,0,WWHT Horz,wwht,20220613-091526_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC035_20220721-123828CDT/Walk_trials.csv
+BSNC035,0,normal,0.05757703,0,Fast,fast_walk,20220613-091636_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC035_20220721-123828CDT/Walk_trials.csv
+BSNC035,0,normal,0.04026806,0,Open Ended,other_walk,20220613-092245_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC035_20220721-123828CDT/Walk_trials.csv
+BSNC036,0,normal,0.09695456,0,Normal,normal_walk,20220613-140058_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC036_20220721-123843CDT/Walk_trials.csv
+BSNC036,0,normal,0.10240772,0,WWHT Horz,wwht,20220613-140254_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC036_20220721-123843CDT/Walk_trials.csv
+BSNC036,0,normal,0.05564265,0,Fast,fast_walk,20220613-140359_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC036_20220721-123843CDT/Walk_trials.csv
+BSNC036,0,normal,0.00610379,0,Open Ended,other_walk,20220613-140951_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC036_20220721-123843CDT/Walk_trials.csv
+BSNC036,0,normal,0.07107456,0,Normal,normal_walk,20220627-135035_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC036_20220721-123843CDT/Walk_trials.csv
+BSNC036,0,normal,0.09727356,0,WWHT Horz,wwht,20220627-135230_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC036_20220721-123843CDT/Walk_trials.csv
+BSNC036,0,normal,0.05447080,0,Fast,fast_walk,20220627-135334_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC036_20220721-123843CDT/Walk_trials.csv
+BSNC036,0,normal,0.01557922,0,Open Ended,other_walk,20220627-135950_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC036_20220721-123843CDT/Walk_trials.csv
+BSNC037,0,normal,0.42791586,0,Normal,normal_walk,20220614-145650_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC037_20220721-123858CDT/Walk_trials.csv
+BSNC037,0,normal,0.59079244,1,WWHT Horz,wwht,20220614-145857_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC037_20220721-123858CDT/Walk_trials.csv
+BSNC037,0,normal,0.17273731,0,Fast,fast_walk,20220614-150003_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC037_20220721-123858CDT/Walk_trials.csv
+BSNC037,0,normal,0.02385868,0,Open Ended,other_walk,20220614-150558_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC037_20220721-123858CDT/Walk_trials.csv
+BSNC037,0,normal,0.12331623,0,Normal,normal_walk,20220719-134857_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC037_20220721-123858CDT/Walk_trials.csv
+BSNC037,0,normal,0.17763561,0,WWHT Horz,wwht,20220719-135025_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC037_20220721-123858CDT/Walk_trials.csv
+BSNC037,0,normal,0.10277599,0,Fast,fast_walk,20220719-135124_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC037_20220721-123858CDT/Walk_trials.csv
+BSNC037,0,normal,0.01847965,0,Open Ended,other_walk,20220719-135652_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC037_20220721-123858CDT/Walk_trials.csv
+BSNC038,0,normal,0.13990231,0,Normal,normal_walk,20220616-122825_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC038_20220721-123912CDT/Walk_trials.csv
+BSNC038,0,normal,0.18071674,0,WWHT Horz,wwht,20220616-123021_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC038_20220721-123912CDT/Walk_trials.csv
+BSNC038,0,normal,0.14066200,0,Fast,fast_walk,20220616-123139_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC038_20220721-123912CDT/Walk_trials.csv
+BSNC038,0,normal,0.02241668,0,Open Ended,other_walk,20220616-123755_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC038_20220721-123912CDT/Walk_trials.csv
+BSNC038,0,normal,0.10609472,0,Normal,normal_walk,20220617-114844_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC038_20220721-123912CDT/Walk_trials.csv
+BSNC038,0,normal,0.13901237,0,WWHT Horz,wwht,20220617-115020_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC038_20220721-123912CDT/Walk_trials.csv
+BSNC038,0,normal,0.07624606,0,Fast,fast_walk,20220617-115121_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC038_20220721-123912CDT/Walk_trials.csv
+BSNC038,0,normal,0.01963844,0,Open Ended,other_walk,20220617-115548_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC038_20220721-123912CDT/Walk_trials.csv
+BSNC039,0,normal,0.19433406,0,Normal,normal_walk,20220617-101353_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC039_20220721-123928CDT/Walk_trials.csv
+BSNC039,0,normal,0.27339600,0,WWHT Horz,wwht,20220617-101644_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC039_20220721-123928CDT/Walk_trials.csv
+BSNC039,0,normal,0.29745602,0,Fast,fast_walk,20220617-101806_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC039_20220721-123928CDT/Walk_trials.csv
+BSNC039,0,normal,0.01140619,0,Open Ended,other_walk,20220617-102551_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC039_20220721-123928CDT/Walk_trials.csv
+BSNC039,0,normal,0.18248420,0,Normal,normal_walk,20220707-154852_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC039_20220721-123928CDT/Walk_trials.csv
+BSNC039,0,normal,0.45710921,0,WWHT Horz,wwht,20220707-155049_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC039_20220721-123928CDT/Walk_trials.csv
+BSNC039,0,normal,0.03975811,0,Fast,fast_walk,20220707-155202_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC039_20220721-123928CDT/Walk_trials.csv
+BSNC039,0,normal,0.00650506,0,Open Ended,other_walk,20220707-155728_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC039_20220721-123928CDT/Walk_trials.csv
+BSNC040,0,normal,0.53091595,1,Normal,normal_walk,20220628-135552_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC040_20220721-123955CDT/Walk_trials.csv
+BSNC040,0,normal,0.47132956,0,WWHT Horz,wwht,20220628-135814_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC040_20220721-123955CDT/Walk_trials.csv
+BSNC040,0,normal,0.32631764,0,Fast,fast_walk,20220628-135940_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC040_20220721-123955CDT/Walk_trials.csv
+BSNC040,0,normal,0.06381267,0,Open Ended,other_walk,20220628-140642_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC040_20220721-123955CDT/Walk_trials.csv
+BSNC041,0,normal,0.24285235,0,Normal,normal_walk,20220630-095639_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC041_20220721-124012CDT/Walk_trials.csv
+BSNC041,0,normal,0.55201586,1,WWHT Horz,wwht,20220630-095826_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC041_20220721-124012CDT/Walk_trials.csv
+BSNC041,0,normal,0.19885486,0,Fast,fast_walk,20220630-095949_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC041_20220721-124012CDT/Walk_trials.csv
+BSNC041,0,normal,0.04019530,0,Open Ended,other_walk,20220630-100613_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC041_20220721-124012CDT/Walk_trials.csv
+BSNC041,0,normal,0.39122825,0,Normal,normal_walk,20220715-134923_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC041_20220721-124012CDT/Walk_trials.csv
+BSNC041,0,normal,0.37336297,0,WWHT Horz,wwht,20220715-135213_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC041_20220721-124012CDT/Walk_trials.csv
+BSNC041,0,normal,0.22558206,0,Fast,fast_walk,20220715-135401_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC041_20220721-124012CDT/Walk_trials.csv
+BSNC041,0,normal,0.02015112,0,Open Ended,other_walk,20220715-140025_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC041_20220721-124012CDT/Walk_trials.csv
+BSNC042,0,normal,0.22204331,0,Normal,normal_walk,20220707-094845_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC042_20220804-130544CDT/Walk_trials.csv
+BSNC042,0,normal,0.54083127,1,WWHT Horz,wwht,20220707-095055_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC042_20220804-130544CDT/Walk_trials.csv
+BSNC042,0,normal,0.11726022,0,Fast,fast_walk,20220707-095233_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC042_20220804-130544CDT/Walk_trials.csv
+BSNC042,0,normal,0.04619755,0,Open Ended,other_walk,20220707-095902_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC042_20220804-130544CDT/Walk_trials.csv
+BSNC042,0,normal,0.15272482,0,Normal,normal_walk,20220804-115348_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC042_20220804-130544CDT/Walk_trials.csv
+BSNC042,0,normal,0.21533266,0,WWHT Horz,wwht,20220804-115544_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC042_20220804-130544CDT/Walk_trials.csv
+BSNC042,0,normal,0.07691020,0,Fast,fast_walk,20220804-115657_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC042_20220804-130544CDT/Walk_trials.csv
+BSNC042,0,normal,0.02967504,0,Open Ended,other_walk,20220804-120258_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC042_20220804-130544CDT/Walk_trials.csv
+BSNC043,0,normal,0.34681039,0,Normal,normal_walk,20220707-121450_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC043_20220721-124032CDT/Walk_trials.csv
+BSNC043,0,normal,0.16783090,0,WWHT Horz,wwht,20220707-121651_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC043_20220721-124032CDT/Walk_trials.csv
+BSNC043,0,normal,0.33298992,0,Fast,fast_walk,20220707-121755_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC043_20220721-124032CDT/Walk_trials.csv
+BSNC043,0,normal,0.03797867,0,Open Ended,other_walk,20220707-122416_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC043_20220721-124032CDT/Walk_trials.csv
+BSNC043,0,normal,0.17773470,0,Normal,normal_walk,20220715-121457_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC043_20220721-124032CDT/Walk_trials.csv
+BSNC043,0,normal,0.27680563,0,WWHT Horz,wwht,20220715-121639_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC043_20220721-124032CDT/Walk_trials.csv
+BSNC043,0,normal,0.10792685,0,Fast,fast_walk,20220715-121756_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC043_20220721-124032CDT/Walk_trials.csv
+BSNC043,0,normal,0.04808497,0,Open Ended,other_walk,20220715-122447_Walk.h5,normal,/Users/lido/Data/HSC Data/Yi_BSWAID APDM IMU Files/BSNC 27-50 APDM/BSNC043_20220721-124032CDT/Walk_trials.csv
+CIP001,1,patient,0.95858645,1,Normal Pace ,normal_walk,20200617-101500_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP01/Walk_trials.csv
+CIP001,1,patient,0.99436963,1,Normal Pace ,normal_walk,20200617-101724_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP01/Walk_trials.csv
+CIP001,1,patient,0.32533909,0,Normal Pace ,normal_walk,20200617-101907_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP01/Walk_trials.csv
+CIP001,1,patient,0.99671848,1,Normal Pace ,normal_walk,20200617-101918_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP01/Walk_trials.csv
+CIP001,1,patient,0.94110065,1,Normal Pace ,normal_walk,20200617-102101_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP01/Walk_trials.csv
+CIP001,1,patient,0.89581603,1,Fast Pace,fast_walk,20200617-102437_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP01/Walk_trials.csv
+CIP002,1,patient,0.99915651,1,Normal Pace ,normal_walk,20200310-194155_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Mobility_Lab_Subject_Export_CIP02_20230203-133254CST/Walk_trials.csv
+CIP002,1,patient,0.99915651,1,Normal Pace ,normal_walk,20200310-194155_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP02/Walk_trials.csv
+CIP002,1,patient,0.99937751,1,WWHT - Horizonatal ,wwht,20200310-194407_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Mobility_Lab_Subject_Export_CIP02_20230203-133254CST/Walk_trials.csv
+CIP002,1,patient,0.99937751,1,WWHT - Horizonatal ,wwht,20200310-194407_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP02/Walk_trials.csv
+CIP002,1,patient,0.99528543,1,Fast Pace,fast_walk,20200310-194750_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Mobility_Lab_Subject_Export_CIP02_20230203-133254CST/Walk_trials.csv
+CIP002,1,patient,0.99528543,1,Fast Pace,fast_walk,20200310-194750_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP02/Walk_trials.csv
+CIP002,1,patient,0.99425804,1,Normal Pace ,normal_walk,20200604-131321_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Mobility_Lab_Subject_Export_CIP02_20230203-133254CST/Walk_trials.csv
+CIP002,1,patient,0.99425804,1,Normal Pace ,normal_walk,20200604-131321_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP02/Walk_trials.csv
+CIP002,1,patient,0.99915418,1,WWHT - Horizonatal ,wwht,20200604-131539_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Mobility_Lab_Subject_Export_CIP02_20230203-133254CST/Walk_trials.csv
+CIP002,1,patient,0.99915418,1,WWHT - Horizonatal ,wwht,20200604-131539_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP02/Walk_trials.csv
+CIP002,1,patient,0.92352545,1,Fast Pace,fast_walk,20200604-131806_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Mobility_Lab_Subject_Export_CIP02_20230203-133254CST/Walk_trials.csv
+CIP002,1,patient,0.92352545,1,Fast Pace,fast_walk,20200604-131806_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP02/Walk_trials.csv
+CIP003,1,patient,0.59012597,1,Normal Pace ,normal_walk,20200311-074457_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP03/Walk_trials.csv
+CIP003,1,patient,0.93400968,1,WWHT - Horizonatal ,wwht,20200311-074834_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP03/Walk_trials.csv
+CIP003,1,patient,0.97802799,1,Fast Pace,fast_walk,20200311-074945_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP03/Walk_trials.csv
+CIP003,1,patient,0.96284888,1,Normal Pace ,normal_walk,20200604-080822_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP03/Walk_trials.csv
+CIP003,1,patient,0.95543367,1,WWHT - Horizonatal ,wwht,20200604-081017_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP03/Walk_trials.csv
+CIP003,1,patient,0.89031784,1,WWHT - Horizonatal ,wwht,20200604-081153_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP03/Walk_trials.csv
+CIP003,1,patient,0.98480777,1,Fast Pace,fast_walk,20200604-081258_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP03/Walk_trials.csv
+CIP004,1,patient,0.84221352,1,Normal Pace ,normal_walk,20200312-094624_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP04/Walk_trials.csv
+CIP004,1,patient,0.93580725,1,WWHT - Horizonatal ,wwht,20200312-095003_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP04/Walk_trials.csv
+CIP004,1,patient,0.98759613,1,Fast Pace,fast_walk,20200312-095321_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP04/Walk_trials.csv
+CIP005,1,patient,0.89462876,1,Normal Pace ,normal_walk,20200721-083028_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.98338807,1,Normal Pace ,normal_walk,20200721-083242_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.29329338,0,Normal Pace ,normal_walk,20200721-083454_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.89465183,1,Normal Pace ,normal_walk,20200721-083526_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.99777407,1,WWHT - Horizonatal ,wwht,20200721-083638_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.29329338,0,Fast Pace,fast_walk,20200721-083823_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.95860862,1,Normal Pace ,normal_walk,20200811-083420_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.98514998,1,WWHT - Horizonatal ,wwht,20200811-083642_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.99644734,1,Fast Pace,fast_walk,20200811-083850_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.74273888,1,Normal Pace ,normal_walk,20200909-091346_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.95341080,1,WWHT - Horizonatal ,wwht,20200909-091453_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.96134794,1,Fast Pace,fast_walk,20200909-091612_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.89778095,1,Normal Pace ,normal_walk,20200930-100901_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.75361868,1,WWHT - Horizonatal ,wwht,20200930-101056_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.97145568,1,Fast Pace,fast_walk,20200930-101225_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.42346484,0,Normal Pace ,normal_walk,20201021-093622_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.79435486,1,WWHT - Horizonatal ,wwht,20201021-093821_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.96327341,1,Fast Pace,fast_walk,20201021-094026_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.29329338,0,Normal Pace ,normal_walk,20201111-100134_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.29329338,0,WWHT - Horizonatal ,wwht,20201111-100258_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP005,1,patient,0.29329338,0,Fast Pace,fast_walk,20201111-100418_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP05/Walk_trials.csv
+CIP006,1,patient,0.94430889,1,Normal Pace ,normal_walk,20200722-083452_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.32339595,0,Normal Pace ,normal_walk,20200722-083635_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.93286846,1,Normal Pace ,normal_walk,20200722-083713_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.98558597,1,WWHT - Horizonatal ,wwht,20200722-083910_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.90797975,1,WWHT - Horizonatal ,wwht,20200722-084049_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.92989947,1,Fast Pace,fast_walk,20200722-084330_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.91086378,1,Normal Pace ,normal_walk,20200819-085542_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.97091928,1,WWHT - Horizonatal ,wwht,20200819-085814_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.84458004,1,Fast Pace,fast_walk,20200819-090123_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.68221432,1,Normal Pace ,normal_walk,20200909-080318_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.97452350,1,WWHT - Horizonatal ,wwht,20200909-080458_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.63855966,1,Fast Pace,fast_walk,20200909-080625_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.87944916,1,Normal Pace ,normal_walk,20201021-075837_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.62049459,1,WWHT - Horizonatal ,wwht,20201021-080241_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.58978133,1,Fast Pace,fast_walk,20201021-080500_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.32339595,0,Normal Pace ,normal_walk,20201111-082037_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.32339595,0,WWHT - Horizonatal ,wwht,20201111-082228_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP006,1,patient,0.32339595,0,Fast Pace,fast_walk,20201111-082417_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP06/Walk_trials.csv
+CIP007,1,patient,0.89976413,1,Normal Pace ,normal_walk,20200807-083127_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP07/Walk_trials.csv
+CIP007,1,patient,0.89976413,1,Normal Pace ,normal_walk,20200807-083127_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/zip files/CIP07/Walk_trials.csv
+CIP007,1,patient,0.95610887,1,WWHT - Horizonatal ,wwht,20200807-083346_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP07/Walk_trials.csv
+CIP007,1,patient,0.95610887,1,WWHT - Horizonatal ,wwht,20200807-083346_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/zip files/CIP07/Walk_trials.csv
+CIP007,1,patient,0.98005277,1,Fast Pace,fast_walk,20200807-083655_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP07/Walk_trials.csv
+CIP007,1,patient,0.98005277,1,Fast Pace,fast_walk,20200807-083655_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/zip files/CIP07/Walk_trials.csv
+CIP009,1,patient,0.96846734,1,Normal Pace ,normal_walk,20200828-100752_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP09/Walk_trials.csv
+CIP009,1,patient,0.63941581,1,WWHT - Horizonatal ,wwht,20200828-101010_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP09/Walk_trials.csv
+CIP009,1,patient,0.98147808,1,Fast Pace,fast_walk,20200828-101230_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP09/Walk_trials.csv
+CIP009,1,patient,0.99944983,1,Normal Pace ,normal_walk,20200918-121445_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP09/Walk_trials.csv
+CIP009,1,patient,0.98443316,1,WWHT - Horizonatal ,wwht,20200918-121645_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP09/Walk_trials.csv
+CIP009,1,patient,0.99624511,1,Fast Pace,fast_walk,20200918-121848_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP09/Walk_trials.csv
+CIP009,1,patient,0.99833163,1,Normal Pace ,normal_walk,20201009-121102_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP09/Walk_trials.csv
+CIP009,1,patient,0.94728433,1,WWHT - Horizonatal ,wwht,20201009-121601_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP09/Walk_trials.csv
+CIP009,1,patient,0.78059174,1,Fast Pace,fast_walk,20201009-121913_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP09/Walk_trials.csv
+CIP009,1,patient,0.65551695,1,Normal Pace ,normal_walk,20201030-120847_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP09/Walk_trials.csv
+CIP009,1,patient,0.22155025,0,Normal Pace ,normal_walk,20201030-121009_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP09/Walk_trials.csv
+CIP009,1,patient,0.93852222,1,Normal Pace ,normal_walk,20201030-121125_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP09/Walk_trials.csv
+CIP009,1,patient,0.98026083,1,WWHT - Horizonatal ,wwht,20201030-121343_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP09/Walk_trials.csv
+CIP009,1,patient,0.98278028,1,Fast Pace,fast_walk,20201030-121547_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP09/Walk_trials.csv
+CIP010,1,patient,0.96993096,1,Normal Pace ,normal_walk,20200924-111058_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP010/Walk_trials.csv
+CIP010,1,patient,0.56149854,1,WWHT - Horizonatal ,wwht,20200924-111419_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP010/Walk_trials.csv
+CIP010,1,patient,0.95181591,1,Fast Pace,fast_walk,20200924-111615_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP010/Walk_trials.csv
+CIP010,1,patient,0.99929402,1,Normal Pace ,normal_walk,20201015-085411_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP010/Walk_trials.csv
+CIP010,1,patient,0.99632305,1,WWHT - Horizonatal ,wwht,20201015-085715_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP010/Walk_trials.csv
+CIP010,1,patient,0.99682102,1,Fast Pace,fast_walk,20201015-090043_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP010/Walk_trials.csv
+CIP010,1,patient,0.90123494,1,Normal Pace ,normal_walk,20201216-152956_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP010/Walk_trials.csv
+CIP010,1,patient,0.64322571,1,WWHT - Horizonatal ,wwht,20201216-153223_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP010/Walk_trials.csv
+CIP010,1,patient,0.71523563,1,Fast Pace,fast_walk,20201216-153400_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP010/Walk_trials.csv
+CIP011,1,patient,0.31472158,0,Normal Pace ,normal_walk,20201201-082349_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP011/Walk_trials.csv
+CIP011,1,patient,0.31472158,0,WWHT - Horizonatal ,wwht,20201201-082632_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP011/Walk_trials.csv
+CIP011,1,patient,0.31472158,0,Fast Pace,fast_walk,20201201-082831_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP011/Walk_trials.csv
+CIP011,1,patient,0.31472158,0,Fast Pace,fast_walk,20201201-082902_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP011/Walk_trials.csv
+CIP011,1,patient,0.75137702,1,Normal Pace ,normal_walk,20210105-074453_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP011/Walk_trials.csv
+CIP011,1,patient,0.28666884,0,WWHT - Horizonatal ,wwht,20210105-074743_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP011/Walk_trials.csv
+CIP011,1,patient,0.43753501,0,Fast Pace,fast_walk,20210105-074938_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP011/Walk_trials.csv
+CIP011,1,patient,0.12640818,0,Normal Pace ,normal_walk,20210126-085936_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP011/Walk_trials.csv
+CIP011,1,patient,0.06000889,0,WWHT - Horizonatal ,wwht,20210126-090222_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP011/Walk_trials.csv
+CIP011,1,patient,0.12239012,0,Fast Pace,fast_walk,20210126-090419_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP011/Walk_trials.csv
+CIP012,1,patient,0.63570792,1,Normal Pace ,normal_walk,20201209-090724_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP012/Walk_trials.csv
+CIP012,1,patient,0.73149105,1,WWHT - Horizonatal ,wwht,20201209-091046_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP012/Walk_trials.csv
+CIP012,1,patient,0.18526079,0,Fast Pace,fast_walk,20201209-091237_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP012/Walk_trials.csv
+CIP012,1,patient,0.39509678,0,Normal Pace ,normal_walk,20201230-094249_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP012/Walk_trials.csv
+CIP012,1,patient,0.35917116,0,WWHT - Horizonatal ,wwht,20201230-094600_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP012/Walk_trials.csv
+CIP012,1,patient,0.41969381,0,Fast Pace,fast_walk,20201230-094802_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP012/Walk_trials.csv
+CIP012,1,patient,0.17656909,0,Normal Pace ,normal_walk,20210120-124433_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP012/Walk_trials.csv
+CIP012,1,patient,0.29137319,0,WWHT - Horizonatal ,wwht,20210120-124704_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP012/Walk_trials.csv
+CIP012,1,patient,0.78040645,1,Fast Pace,fast_walk,20210120-124829_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP012/Walk_trials.csv
+CIP013,1,patient,0.98162069,1,Normal Pace ,normal_walk,20201223-090955_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP013,1,patient,0.99966784,1,WWHT - Horizonatal ,wwht,20201223-091256_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP013,1,patient,0.40057197,0,Fast Pace,fast_walk,20201223-091440_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP013,1,patient,0.52171141,1,Normal Pace ,normal_walk,20210113-090606_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP013,1,patient,0.70990538,1,WWHT - Horizonatal ,wwht,20210113-090822_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP013,1,patient,0.08261654,0,Fast Pace,fast_walk,20210113-090945_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP013,1,patient,0.45175035,0,Normal Pace ,normal_walk,20210212-125002_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP013,1,patient,0.54525325,1,WWHT - Horizonatal ,wwht,20210212-125307_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP013,1,patient,0.18541105,0,Fast Pace,fast_walk,20210212-125430_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP013,1,patient,0.70073370,1,Normal Pace ,normal_walk,20210402-104720_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP013,1,patient,0.35434825,0,WWHT - Horizonatal ,wwht,20210402-104935_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP013,1,patient,0.83689761,1,Fast Pace,fast_walk,20210402-105127_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP013,1,patient,0.67027538,1,Fast Pace,fast_walk,20210402-105241_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP013,1,patient,0.30417349,0,Normal Pace ,normal_walk,20210423-095632_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP013,1,patient,0.37178681,0,WWHT - Horizonatal ,wwht,20210423-095758_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP013,1,patient,0.32098040,0,WWHT-vertical ,wwht,20210423-095929_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP013,1,patient,0.57389495,1,Fast Pace,fast_walk,20210423-100001_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP013/Walk_trials.csv
+CIP014,1,patient,0.77168872,1,Normal Pace ,normal_walk,20210107-090912_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP014/Walk_trials.csv
+CIP014,1,patient,0.98717862,1,WWHT - Horizonatal ,wwht,20210107-091143_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP014/Walk_trials.csv
+CIP014,1,patient,0.94364310,1,Fast Pace,fast_walk,20210107-091357_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP014/Walk_trials.csv
+CIP014,1,patient,0.91290990,1,Normal Pace ,normal_walk,20210107-091606_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP014/Walk_trials.csv
+CIP014,1,patient,0.96246102,1,Normal Pace ,normal_walk,20210128-091041_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP014/Walk_trials.csv
+CIP014,1,patient,0.98841466,1,Fast Pace,fast_walk,20210128-091234_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP014/Walk_trials.csv
+CIP015,1,patient,0.79276611,1,Normal Pace ,normal_walk,20210115-100131_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP015/Walk_trials.csv
+CIP015,1,patient,0.65639112,1,WWHT - Horizonatal ,wwht,20210115-100454_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP015/Walk_trials.csv
+CIP015,1,patient,0.91088012,1,Fast Pace,fast_walk,20210115-100649_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP015/Walk_trials.csv
+CIP016,1,patient,0.85274851,1,Normal Pace ,normal_walk,20210309-081306_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP016/Walk_trials.csv
+CIP016,1,patient,0.94475080,1,WWHT - Horizonatal ,wwht,20210309-081548_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP016/Walk_trials.csv
+CIP016,1,patient,0.65322781,1,Fast Pace,fast_walk,20210309-081720_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP016/Walk_trials.csv
+CIP016,1,patient,0.30642534,0,Normal Pace ,normal_walk,20210330-075945_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP016/Walk_trials.csv
+CIP016,1,patient,0.30994907,0,Normal Pace ,normal_walk,20210330-080047_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP016/Walk_trials.csv
+CIP016,1,patient,0.73330519,1,WWHT - Horizonatal ,wwht,20210330-080432_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP016/Walk_trials.csv
+CIP016,1,patient,0.56758025,1,Fast Pace,fast_walk,20210330-080550_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP016/Walk_trials.csv
+CIP016,1,patient,0.65859976,1,Normal Pace ,normal_walk,20210511-082809_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP016/Walk_trials.csv
+CIP016,1,patient,0.58934085,1,WWHT - Horizonatal ,wwht,20210511-083007_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP016/Walk_trials.csv
+CIP016,1,patient,0.87478126,1,Fast Pace,fast_walk,20210511-083138_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP016/Walk_trials.csv
+CIP016,1,patient,0.56696053,1,Normal Pace ,normal_walk,20210601-080640_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP016/Walk_trials.csv
+CIP016,1,patient,0.63741672,1,WWHT - Horizonatal ,wwht,20210601-080806_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP016/Walk_trials.csv
+CIP016,1,patient,0.50117651,1,Fast Pace,fast_walk,20210601-081038_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP016/Walk_trials.csv
+CIP016,1,patient,0.42243457,0,Normal Pace ,normal_walk,20210622-080538_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP016/Walk_trials.csv
+CIP016,1,patient,0.84446558,1,WWHT - Horizonatal ,wwht,20210622-080705_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP016/Walk_trials.csv
+CIP016,1,patient,0.83643563,1,Fast Pace,fast_walk,20210622-080838_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP016/Walk_trials.csv
+CIP017,1,patient,0.44291913,0,Normal Pace ,normal_walk,20210318-084532_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP017/Walk_trials.csv
+CIP017,1,patient,0.71593235,1,WWHT - Horizonatal ,wwht,20210318-084801_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP017/Walk_trials.csv
+CIP017,1,patient,0.68755163,1,Fast Pace,fast_walk,20210318-084929_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP017/Walk_trials.csv
+CIP017,1,patient,0.34831416,0,Normal Pace ,normal_walk,20210402-114203_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP017/Walk_trials.csv
+CIP017,1,patient,0.76279198,1,WWHT - Horizonatal ,wwht,20210402-114402_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP017/Walk_trials.csv
+CIP017,1,patient,0.66060427,1,Fast Pace,fast_walk,20210402-114523_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP017/Walk_trials.csv
+CIP017,1,patient,0.62708897,1,Normal Pace ,normal_walk,20210422-122409_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP017/Walk_trials.csv
+CIP017,1,patient,0.63116602,1,WWHT - Horizonatal ,wwht,20210422-122547_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP017/Walk_trials.csv
+CIP017,1,patient,0.63652376,1,Fast Pace,fast_walk,20210422-122658_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP017/Walk_trials.csv
+CIP017,1,patient,0.29824848,0,Normal Pace ,normal_walk,20210518-144401_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP017/Walk_trials.csv
+CIP017,1,patient,0.28339059,0,WWHT - Horizonatal ,wwht,20210518-144557_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP017/Walk_trials.csv
+CIP017,1,patient,0.19066354,0,Fast Pace,fast_walk,20210518-144739_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP017/Walk_trials.csv
+CIP018,1,patient,0.97060345,1,Normal Pace ,normal_walk,20210422-091837_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP018/V1/Walk_trials.csv
+CIP018,1,patient,0.66321884,1,Normal Pace ,normal_walk,20210422-092224_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP018/V1/Walk_trials.csv
+CIP018,1,patient,0.89830011,1,WWHT - Horizonatal ,wwht,20210422-092406_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP018/V1/Walk_trials.csv
+CIP018,1,patient,0.70758526,1,Fast Pace,fast_walk,20210422-092529_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP018/V1/Walk_trials.csv
+CIP019,1,patient,0.76996911,1,Normal Pace ,normal_walk,20210611-083218_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP019/V1/Walk_trials.csv
+CIP019,1,patient,0.96608970,1,WWHT - Horizonatal ,wwht,20210611-083621_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP019/V1/Walk_trials.csv
+CIP019,1,patient,0.74490948,1,Fast Pace,fast_walk,20210611-083831_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP019/V1/Walk_trials.csv
+CIP019,1,patient,0.54529266,1,2-minute,other_walk,20210611-084118_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP019/V1/Walk_trials.csv
+CIP020,1,patient,0.99996776,1,Normal Pace ,normal_walk,20210617-085855_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP020/V1/Walk_trials.csv
+CIP021,1,patient,0.26493544,0,Normal Pace ,normal_walk,20210622-085511_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP021/V1/Walk_trials.csv
+CIP021,1,patient,0.96069906,1,WWHT - Horizonatal ,wwht,20210622-085902_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP021/V1/Walk_trials.csv
+CIP021,1,patient,0.66639964,1,Fast Pace,fast_walk,20210622-090120_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP021/V1/Walk_trials.csv
+CIP022,1,patient,0.65217178,1,Normal Pace ,normal_walk,20210721-130536_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP022/V1/Walk_trials.csv
+CIP022,1,patient,0.89127339,1,WWHT - Horizonatal ,wwht,20210721-130805_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP022/V1/Walk_trials.csv
+CIP022,1,patient,0.87365941,1,Fast Pace,fast_walk,20210721-130946_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP022/V1/Walk_trials.csv
+CIP023,1,patient,0.60580176,1,Normal Pace ,normal_walk,20210818-152250_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP023/V1/Walk_trials.csv
+CIP023,1,patient,0.78890758,1,WWHT - Horizonatal ,wwht,20210818-152638_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP023/V1/Walk_trials.csv
+CIP023,1,patient,0.09817542,0,Fast Pace,fast_walk,20210818-152836_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/CIP023/V1/Walk_trials.csv
+CIP032,1,patient,0.84625229,1,Normal Pace ,normal_walk,20220208-131857_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP032_20230203-115856CST/Walk_trials.csv
+CIP032,1,patient,0.81698610,1,WWHT - Horizonatal ,wwht,20220208-132236_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP032_20230203-115856CST/Walk_trials.csv
+CIP032,1,patient,0.72800420,1,Fast Pace,fast_walk,20220208-132433_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP032_20230203-115856CST/Walk_trials.csv
+CIP032,1,patient,0.41381763,0,Normal Pace ,normal_walk,20220307-165227_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP032_20230203-115856CST/Walk_trials.csv
+CIP032,1,patient,0.71102554,1,WWHT - Horizonatal ,wwht,20220307-165445_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP032_20230203-115856CST/Walk_trials.csv
+CIP032,1,patient,0.70354946,1,Fast Pace,fast_walk,20220307-165737_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP032_20230203-115856CST/Walk_trials.csv
+CIP032,1,patient,0.46353583,0,Normal Pace ,normal_walk,20220330-163003_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP032_20230203-115856CST/Walk_trials.csv
+CIP032,1,patient,0.28458674,0,WWHT - Horizonatal ,wwht,20220330-163214_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP032_20230203-115856CST/Walk_trials.csv
+CIP032,1,patient,0.79814029,1,Fast Pace,fast_walk,20220330-163336_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP032_20230203-115856CST/Walk_trials.csv
+CIP032,1,patient,0.55517750,1,Normal Pace ,normal_walk,20220419-160307_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP032_20230203-115856CST/Walk_trials.csv
+CIP032,1,patient,0.50950307,1,WWHT - Horizonatal ,wwht,20220419-160511_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP032_20230203-115856CST/Walk_trials.csv
+CIP032,1,patient,0.10742479,0,WWHT-vertical ,wwht,20220419-160632_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP032_20230203-115856CST/Walk_trials.csv
+CIP032,1,patient,0.47924360,0,Normal Pace ,normal_walk,20220510-153321_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP032_20230203-115856CST/Walk_trials.csv
+CIP032,1,patient,0.47094738,0,Normal Pace ,normal_walk,20220602-160414_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP032_20230203-115856CST/Walk_trials.csv
+CIP032,1,patient,0.62124509,1,WWHT - Horizonatal ,wwht,20220602-160618_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP032_20230203-115856CST/Walk_trials.csv
+CIP032,1,patient,0.43452736,0,Fast Pace,fast_walk,20220602-160750_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP032_20230203-115856CST/Walk_trials.csv
+CIP035,1,patient,0.37186195,0,Normal Walk,normal_walk,20231206-074539_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP035_20231206-102727CST/Walk_trials.csv
+CIP035,1,patient,0.78289060,1,Fast Walk,fast_walk,20231206-074814_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP035_20231206-102727CST/Walk_trials.csv
+CIP035,1,patient,0.84802105,1,Cognitive Test - Open Ended,other_walk,20231206-075521_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Old/Mobility_Lab_Subject_Export_CIP035_20231206-102727CST/Walk_trials.csv
+CIP038,1,patient,0.36562925,0,Normal Walk,normal_walk,20240319-120921_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Mobility_Lab_Subject_Export_CIP038_20240726-144009CDT/Walk_trials.csv
+CIP038,1,patient,0.40225332,0,WWHT,wwht,20240319-121140_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Mobility_Lab_Subject_Export_CIP038_20240726-144009CDT/Walk_trials.csv
+CIP038,1,patient,0.21104455,0,Fast Walk,fast_walk,20240319-121358_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Mobility_Lab_Subject_Export_CIP038_20240726-144009CDT/Walk_trials.csv
+CIP038,1,patient,0.29368800,0,Normal Walk,normal_walk,20240411-115223_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Mobility_Lab_Subject_Export_CIP038_20240726-144009CDT/Walk_trials.csv
+CIP038,1,patient,0.36307014,0,WWHT,wwht,20240411-115415_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Mobility_Lab_Subject_Export_CIP038_20240726-144009CDT/Walk_trials.csv
+CIP038,1,patient,0.06033924,0,Fast Walk,fast_walk,20240411-115608_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Mobility_Lab_Subject_Export_CIP038_20240726-144009CDT/Walk_trials.csv
+CIP038,1,patient,0.28739965,0,Normal Walk,normal_walk,20240521-131328_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Mobility_Lab_Subject_Export_CIP038_20240726-144009CDT/Walk_trials.csv
+CIP038,1,patient,0.89488326,1,WWHT,wwht,20240521-131515_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Mobility_Lab_Subject_Export_CIP038_20240726-144009CDT/Walk_trials.csv
+CIP038,1,patient,0.31033456,0,Fast Walk,fast_walk,20240521-131633_Walk.h5,patient,/Users/lido/Data/HSC Data/Yi_CIPN-F APDM IMU Files/(2) Pt Data/Mobility_Lab_Subject_Export_CIP038_20240726-144009CDT/Walk_trials.csv
